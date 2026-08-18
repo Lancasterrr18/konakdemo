@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konak Pastahanesi | Pasta, Ekler, Baklava ve Kurabiye</title>
+    <meta name="description" content="Konak Pastahanesi Küçükçekmece - Özel tasarım pastalar, günlük taze ekler, baklava ve kurabiye çeşitleri ile özel anlarınıza tat katıyoruz.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Konak Pastahanesi | Lezzetin Ustalıkla Buluştuğu Yer">
+    <meta property="og:description" content="Özel gün pastalarından geleneksel tatlılara, özenle hazırlanan lezzetlerimizle en güzel anlarınıza eşlik ediyoruz.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Konak Pastahanesi",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=80",
+      "telephone": "+905301547006",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Küçükçekmece",
+        "addressRegion": "İstanbul",
+        "addressCountry": "TR"
+      },
+      "url": "https://maps.app.goo.gl/wizRKDFKHuhg3DgZ6",
+      "servesCuisine": ["Patisserie", "Bakery", "Desserts"],
+      "priceRange": "₺₺"
+    }
+    </script>
+
+    <style>
+        /* CSS Değişkenleri - Kurumsal Renk Paleti */
+        :root {
+            --bg-cream: #FAF7F2;
+            --bg-card: #FFFFFF;
+            --text-main: #2C221E;
+            --text-muted: #6B5E57;
+            --primary-brown: #3D261D;
+            --accent-gold: #C5A059;
+            --accent-gold-hover: #B08C45;
+            --accent-burgundy: #6B1D2F;
+            --border-color: #EAE3D9;
+            --shadow-sm: 0 4px 20px rgba(61, 38, 29, 0.05);
+            --shadow-md: 0 10px 30px rgba(61, 38, 29, 0.08);
+            --shadow-lg: 0 20px 40px rgba(61, 38, 29, 0.12);
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            --font-title: 'Cormorant Garamond', serif;
+            --font-body: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Sıfırlama ve Temel Stiller */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-cream);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: 70px; /* Mobil alt bar mesafesi */
+        }
+
+        @media (min-width: 992px) {
+            body { padding-bottom: 0; }
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul { list-style: none; }
+
+        /* Tipografi */
+        h1, h2, h3, h4, .font-serif {
+            font-family: var(--font-title);
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        .section-tag {
+            display: inline-block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            color: var(--primary-brown);
+            margin-bottom: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .section-title { font-size: 3rem; }
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2.5rem auto;
+            font-size: 1.05rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Buton Stilleri */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.85rem 1.75rem;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid transparent;
+            gap: 0.5rem;
+            text-align: center;
+        }
+
+        .btn-gold {
+            background-color: var(--accent-gold);
+            color: #FFFFFF;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--accent-gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(197, 160, 89, 0.3);
+        }
+
+        .btn-outline-light {
+            border-color: rgba(255, 255, 255, 0.4);
+            color: #FFFFFF;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-outline-light:hover {
+            border-color: #FFFFFF;
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-dark {
+            border-color: var(--primary-brown);
+            color: var(--primary-brown);
+            background: transparent;
+        }
+
+        .btn-outline-dark:hover {
+            background: var(--primary-brown);
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        /* Üst Menü / Navbar */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+            padding: 1.25rem 0;
+        }
+
+        .header.scrolled {
+            background-color: rgba(250, 247, 242, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 0.85rem 0;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text {
+            font-family: var(--font-title);
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #FFFFFF;
+            transition: var(--transition);
+        }
+
+        .logo-sub {
+            font-size: 0.65rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            margin-top: -3px;
+        }
+
+        .header.scrolled .logo-text {
+            color: var(--primary-brown);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.85);
+            position: relative;
+        }
+
+        .header.scrolled .nav-link {
+            color: var(--text-main);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-gold);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after { width: 100%; }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: #FFFFFF;
+            margin: 5px 0;
+            transition: var(--transition);
+        }
+
+        .header.scrolled .hamburger span {
+            background-color: var(--primary-brown);
+        }
+
+        @media (max-width: 991px) {
+            .hamburger { display: block; }
+            .nav-btn-desktop { display: none; }
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 350px;
+                height: 100vh;
+                background-color: var(--bg-cream);
+                flex-direction: column;
+                justify-content: center;
+                gap: 1.5rem;
+                box-shadow: var(--shadow-lg);
+                transition: var(--transition);
+                padding: 2rem;
+            }
+            .nav-menu.active { right: 0; }
+            .nav-link {
+                color: var(--primary-brown) !important;
+                font-size: 1.1rem;
+            }
+            .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+            .hamburger.active span:nth-child(2) { opacity: 0; }
+            .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(6px, -6px); }
+        }
+
+        /* Hero Alanı */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 0 4rem 0;
+            background-color: var(--primary-brown);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Görsel Değişimi İçin: Aşağıdaki Unsplash URL'sini güncelleyin */
+            background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.05);
+            animation: heroZoom 20s infinite alternate ease-in-out;
+        }
+
+        @keyframes heroZoom {
+            from { transform: scale(1); }
+            to { transform: scale(1.08); }
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(30, 18, 13, 0.75) 0%, rgba(30, 18, 13, 0.85) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: #FFFFFF;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(197, 160, 89, 0.15);
+            border: 1px solid rgba(197, 160, 89, 0.4);
+            color: var(--accent-gold);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title {
+            font-size: 2.75rem;
+            margin-bottom: 1.25rem;
+            font-weight: 700;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        @media (min-width: 768px) {
+            .hero-title { font-size: 4.25rem; }
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 2.5rem;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .hero-features {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .hero-features { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .hero-feature-item {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .hero-feature-item::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background-color: var(--accent-gold);
+            border-radius: 50%;
+        }
+
+        /* Bölüm Alanları */
+        .section {
+            padding: 5rem 0;
+        }
+
+        @media (min-width: 992px) {
+            .section { padding: 7rem 0; }
+        }
+
+        /* Hakkımızda Bölümü */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .about-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-image {
+            border-radius: 8px;
+            box-shadow: var(--shadow-lg);
+            width: 100%;
+            height: 450px;
+        }
+
+        .about-badge-card {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background-color: #FFFFFF;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .about-badge-card { display: block; }
+        }
+
+        .about-badge-title {
+            font-size: 1.25rem;
+            color: var(--primary-brown);
+        }
+
+        .about-badge-sub {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .about-content {
+            text-align: left;
+        }
+
+        .about-p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .about-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 2rem;
+        }
+
+        .about-tag {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-color);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--primary-brown);
+            font-weight: 500;
+        }
+
+        /* Lezzetlerimiz Bölümü */
+        .categories-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 600px) {
+            .categories-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (min-width: 992px) {
+            .categories-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .category-card {
+            background-color: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .category-img-wrap {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .category-img {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s ease;
+        }
+
+        .category-card:hover .category-img {
+            transform: scale(1.05);
+        }
+
+        .category-body {
+            padding: 1.5rem;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            color: var(--primary-brown);
+            margin-bottom: 0.5rem;
+        }
+
+        .category-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Özel Tasarım Pastalar Bölümü */
+        .custom-design {
+            background-color: #FFFFFF;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .custom-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .custom-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        .custom-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin: 2rem 0;
+        }
+
+        .custom-pill {
+            background-color: var(--bg-cream);
+            border: 1px solid var(--border-color);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--primary-brown);
+            font-weight: 500;
+        }
+
+        /* Ustalık ve Kalite Bölümü */
+        .features-section {
+            background-color: var(--primary-brown);
+            color: #FFFFFF;
+        }
+
+        .features-section .section-title {
+            color: #FFFFFF;
+        }
+
+        .features-section .section-desc {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 600px) {
+            .features-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (min-width: 992px) {
+            .features-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 2rem 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            transform: translateY(-3px);
+        }
+
+        .feature-title {
+            font-size: 1.35rem;
+            color: var(--accent-gold);
+            margin-bottom: 0.75rem;
+        }
+
+        .feature-desc {
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        /* Galeri Bölümü */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.25rem;
+            }
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.08);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(61, 38, 29, 0.4);
+            opacity: 0;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-action {
+            text-align: center;
+            margin-top: 2.5rem;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-img {
+            max-width: 90%;
+            max-height: 80vh;
+            border-radius: 4px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-close, .lightbox-prev, .lightbox-next {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            color: #FFFFFF;
+            border: none;
+            font-size: 1.5rem;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .lightbox-close { top: 20px; right: 20px; }
+        .lightbox-prev { left: 20px; }
+        .lightbox-next { right: 20px; }
+
+        /* Müşteri Deneyimi Bölümü */
+        .experience-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .experience-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .experience-card {
+            background: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .experience-img {
+            height: 200px;
+            width: 100%;
+        }
+
+        .experience-body {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .experience-title {
+            font-size: 1.35rem;
+            color: var(--primary-brown);
+            margin-bottom: 0.5rem;
+        }
+
+        .experience-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* İletişim Bölümü */
+        .contact-card {
+            background-color: var(--primary-brown);
+            color: #FFFFFF;
+            border-radius: 12px;
+            padding: 2.5rem 1.5rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        @media (min-width: 768px) {
+            .contact-card { padding: 4rem 3rem; }
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+
+        @media (min-width: 992px) {
+            .contact-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        .contact-info-title {
+            font-size: 2.25rem;
+            color: #FFFFFF;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info-p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 2rem;
+        }
+
+        .contact-list {
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .contact-item-title {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-gold);
+        }
+
+        .contact-item-value {
+            font-size: 1.1rem;
+            color: #FFFFFF;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .map-placeholder {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            height: 100%;
+            min-height: 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .map-placeholder-title {
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #1A100C;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 4rem 0 2rem 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .footer-grid { grid-template-columns: 2fr 1fr 1.5fr; }
+        }
+
+        .footer-logo-text {
+            font-family: var(--font-title);
+            font-size: 1.5rem;
+            color: #FFFFFF;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-desc {
+            font-size: 0.9rem;
+            max-width: 320px;
+            line-height: 1.6;
+        }
+
+        .footer-heading {
+            font-size: 1.1rem;
+            color: #FFFFFF;
+            margin-bottom: 1.25rem;
+            font-family: var(--font-body);
+            font-weight: 600;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.6rem;
+        }
+
+        .footer-links a {
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        /* Sabit Mobil İletişim Çubuğu */
+        .mobile-nav-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #FFFFFF;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-around;
+            padding: 0.6rem 0;
+            z-index: 999;
+            border-top: 1px solid var(--border-color);
+        }
+
+        @media (min-width: 992px) {
+            .mobile-nav-bar { display: none; }
+        }
+
+        .mobile-nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 0.75rem;
+            color: var(--primary-brown);
+            font-weight: 600;
+            flex: 1;
+            text-align: center;
+        }
+
+        .mobile-nav-item span {
+            margin-top: 2px;
+        }
+
+        /* Animasyonlar & Erişilebilirlik */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+            .hero-bg { transform: none !important; }
+            .fade-up { opacity: 1 !important; transform: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Üst Menü -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Konak Pastahanesi Ana Sayfa">
+                <span class="logo-text">KONAK PASTAHANESİ</span>
+                <span class="logo-sub">Gelenekten Gelen Lezzet</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#anasyfa" class="nav-link">Ana Sayfa</a></li>
+                    <li><a href="#hikayemiz" class="nav-link">Hikâyemiz</a></li>
+                    <li><a href="#lezzetlerimiz" class="nav-link">Lezzetlerimiz</a></li>
+                    <li><a href="#ozeltasarim" class="nav-link">Özel Tasarımlar</a></li>
+                    <li><a href="#galeri" class="nav-link">Galeri</a></li>
+                    <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:+905301547006" class="btn btn-gold nav-btn-desktop">Bize Ulaşın</a>
+
+            <button class="hamburger" id="hamburger" aria-label="Menüyü Aç/Kapat">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Alanı -->
+    <section class="hero" id="anasyfa">
+        <!-- Görsel Değişimi: background-image style attribute üzerinden güncellenebilir -->
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content fade-up">
+                <span class="hero-badge">İstanbul • Küçükçekmece</span>
+                <h1 class="hero-title">Her Kutlamaya Özel Bir Lezzet</h1>
+                <p class="hero-desc">Özel gün pastalarından geleneksel tatlılara, özenle hazırlanan lezzetlerimizle en güzel anlarınıza eşlik ediyoruz.</p>
+                <div class="hero-actions">
+                    <a href="tel:+905301547006" class="btn btn-gold">Bizi Arayın</a>
+                    <a href="https://maps.app.goo.gl/wizRKDFKHuhg3DgZ6" target="_blank" rel="noopener" class="btn btn-outline-light">Yol Tarifi Al</a>
+                </div>
+                <div class="hero-features">
+                    <div class="hero-feature-item">Günlük ve özenli üretim</div>
+                    <div class="hero-feature-item">Kişiye özel pasta tasarımı</div>
+                    <div class="hero-feature-item">Usta işi geleneksel lezzetler</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hakkımızda Bölümü -->
+    <section class="section" id="hikayemiz">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper fade-up">
+                    <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                    <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=800&q=80" alt="Konak Pastahanesi Üretim ve Sunum" class="about-image" loading="lazy">
+                    <div class="about-badge-card">
+                        <div class="about-badge-title font-serif">Usta Dokunuşu</div>
+                        <div class="about-badge-sub">Geleneksel Tarifler</div>
+                    </div>
+                </div>
+                <div class="about-content fade-up">
+                    <span class="section-tag">HİKÂYEMİZ</span>
+                    <h2 class="section-title">Lezzetin Ustalıkla Buluştuğu Yer</h2>
+                    <p class="about-p">Konak Pastahanesi olarak, tatlı anlayışımızı geleneksel ustalık ve modern estetik anlayışıyla birleştiriyoruz. Mutfağımızda hazırlanan her bir özel gün pastası, ekler, baklava ve kurabiye çeşidi, tazeliğe ve detaylara gösterilen özenin bir sonucudur.</p>
+                    <p class="about-p">Küçükçekmece’deki adresimizde, en mutlu günlerinize tat katmak ve sevdiklerinizle paylaşacağınız anları daha da özel kılmak adına özenle çalışmaya devam ediyoruz.</p>
+                    <div class="about-tags">
+                        <span class="about-tag">Özenli Sunum</span>
+                        <span class="about-tag">Taze Lezzetler</span>
+                        <span class="about-tag">Usta Dokunuşu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lezzetlerimiz Bölümü -->
+    <section class="section" id="lezzetlerimiz" style="background-color: #F4EFEA;">
+        <div class="container" style="text-align: center;">
+            <span class="section-tag fade-up">ÇEŞİTLERİMİZ</span>
+            <h2 class="section-title fade-up">Özenle Hazırlanan Lezzetler</h2>
+            <p class="section-desc fade-up">Her biri ustalıkla hazırlanan, en taze içeriklerle sunulan seçkin kategori çeşitlerimiz.</p>
+
+            <div class="categories-grid">
+                <!-- Kategori 1 -->
+                <div class="category-card fade-up">
+                    <div class="category-img-wrap">
+                        <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                        <img src="https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=600&q=80" alt="Özel Tasarım Pastalar" class="category-img" loading="lazy">
+                    </div>
+                    <div class="category-body">
+                        <h3 class="category-title">Özel Tasarım Pastalar</h3>
+                        <p class="category-desc">Kutlamalarınıza değer katan, konseptinize uygun kişiye özel detaylı tasarımlar.</p>
+                    </div>
+                </div>
+
+                <!-- Kategori 2 -->
+                <div class="category-card fade-up">
+                    <div class="category-img-wrap">
+                        <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80" alt="Yaş Pastalar" class="category-img" loading="lazy">
+                    </div>
+                    <div class="category-body">
+                        <h3 class="category-title">Yaş Pastalar</h3>
+                        <p class="category-desc">Taze meyveler ve kaliteli çikolata ile harmanlanmış yumuşak pandispanyalı pastalar.</p>
+                    </div>
+                </div>
+
+                <!-- Kategori 3 -->
+                <div class="category-card fade-up">
+                    <div class="category-img-wrap">
+                        <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                        <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=600&q=80" alt="Ekler ve Tatlılar" class="category-img" loading="lazy">
+                    </div>
+                    <div class="category-body">
+                        <h3 class="category-title">Ekler ve Tatlılar</h3>
+                        <p class="category-desc">İpeksi kreması ve dışı çıtır hamuruyla günün her anına tat katan ekler çeşitleri.</p>
+                    </div>
+                </div>
+
+                <!-- Kategori 4 -->
+                <div class="category-card fade-up">
+                    <div class="category-img-wrap">
+                        <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                        <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=600&q=80" alt="Baklava Çeşitleri" class="category-img" loading="lazy">
+                    </div>
+                    <div class="category-body">
+                        <h3 class="category-title">Baklava Çeşitleri</h3>
+                        <p class="category-desc">İncecik açılmış yufkası ve bol antep fıstığıyla geleneksel şerbetli tatlılar.</p>
+                    </div>
+                </div>
+
+                <!-- Kategori 5 -->
+                <div class="category-card fade-up">
+                    <div class="category-img-wrap">
+                        <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80" alt="Kurabiye Çeşitleri" class="category-img" loading="lazy">
+                    </div>
+                    <div class="category-body">
+                        <h3 class="category-title">Kurabiye Çeşitleri</h3>
+                        <p class="category-desc">Ağızda dağılan kıvamı ve nefis aromalarıyla tatlı ve tuzlu taze kurabiyeler.</p>
+                    </div>
+                </div>
+
+                <!-- Kategori 6 -->
+                <div class="category-card fade-up">
+                    <div class="category-img-wrap">
+                        <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                        <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=600&q=80" alt="Kutlama Pastaları" class="category-img" loading="lazy">
+                    </div>
+                    <div class="category-body">
+                        <h3 class="category-title">Kutlama Pastaları</h3>
+                        <p class="category-desc">Yıl dönümü, başarı ve tüm özel anlar için şık görünümlü kutlama pastaları.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Özel Tasarım Pastalar Bölümü -->
+    <section class="section custom-design" id="ozeltasarim">
+        <div class="container">
+            <div class="custom-grid">
+                <div class="custom-content fade-up">
+                    <span class="section-tag">KİŞİYE ÖZEL</span>
+                    <h2 class="section-title">Hayalinizdeki Pastayı Birlikte Tasarlayalım</h2>
+                    <p class="about-p">Doğum günlerinden en özel kutlamalara kadar, konseptinize ve hayalinize uygun pastalar özenle hazırlanır.</p>
+                    
+                    <div class="custom-pills">
+                        <span class="custom-pill">Doğum Günü</span>
+                        <span class="custom-pill">Nişan ve Söz</span>
+                        <span class="custom-pill">Düğün</span>
+                        <span class="custom-pill">Çocuklara Özel</span>
+                        <span class="custom-pill">Fotoğraflı Pasta</span>
+                        <span class="custom-pill">Kurumsal Kutlama</span>
+                    </div>
+
+                    <a href="tel:+905301547006" class="btn btn-gold">Özel Pasta İçin İletişime Geçin</a>
+                </div>
+                <div class="custom-image-wrap fade-up">
+                    <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                    <img src="https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=800&q=80" alt="Kişiye Özel Tasarım Pasta" style="border-radius: 8px; box-shadow: var(--shadow-lg);" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ustalık ve Kalite Bölümü -->
+    <section class="section features-section">
+        <div class="container" style="text-align: center;">
+            <span class="section-tag fade-up" style="color: var(--accent-gold);">YAKLAŞIMIMIZ</span>
+            <h2 class="section-title fade-up">Kalite ve Ustalık Anlayışımız</h2>
+            <p class="section-desc fade-up">Her aşamada özenli bir süreç yürüterek lezzetlerimizi sunuyoruz.</p>
+
+            <div class="features-grid">
+                <div class="feature-card fade-up">
+                    <h3 class="feature-title font-serif">Özenli Hazırlık</h3>
+                    <p class="feature-desc">Seçkin malzemeler ve titiz çalışma ile lezzetlerimizi hazırlıyoruz.</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <h3 class="feature-title font-serif">Usta Dokunuşu</h3>
+                    <p class="feature-desc">Uzman ustalığımız ve yılların getirdiği tecrübeyle şekillenen tatlar.</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <h3 class="feature-title font-serif">Şık Sunum</h3>
+                    <p class="feature-desc">Damak tadı kadar göz estetiğine de hitap eden zarafet.</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <h3 class="feature-title font-serif">Her Güne Özel Lezzet</h3>
+                    <p class="feature-desc">Günlük düzenimizde taze ve özenli ürünleri sizlerle buluşturuyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Bölümü -->
+    <section class="section" id="galeri">
+        <div class="container" style="text-align: center;">
+            <span class="section-tag fade-up">GALERİ</span>
+            <h2 class="section-title fade-up">Ürünlerimizden Kareler</h2>
+            <p class="section-desc fade-up">Pastalarımız, tatlılarımız ve özel tasarımlarımızdan görseller.</p>
+
+            <div class="gallery-grid">
+                <!-- Galeri Görselleri (Görsel Değişimi: src attribute'ları değiştirilebilir) -->
+                <div class="gallery-item fade-up" onclick="openLightbox(0)">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Özel Tasarım Pasta" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">İncele</div>
+                </div>
+                <div class="gallery-item fade-up" onclick="openLightbox(1)">
+                    <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=600&q=80" alt="Taze Ekler" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">İncele</div>
+                </div>
+                <div class="gallery-item fade-up" onclick="openLightbox(2)">
+                    <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=600&q=80" alt="Geleneksel Baklava" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">İncele</div>
+                </div>
+                <div class="gallery-item fade-up" onclick="openLightbox(3)">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80" alt="Butik Kurabiye" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">İncele</div>
+                </div>
+                <div class="gallery-item fade-up" onclick="openLightbox(4)">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80" alt="Meyveli Yaş Pasta" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">İncele</div>
+                </div>
+                <div class="gallery-item fade-up" onclick="openLightbox(5)">
+                    <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=600&q=80" alt="Kutlama Pastası" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">İncele</div>
+                </div>
+            </div>
+
+            <div class="gallery-action fade-up">
+                <a href="https://instagram.com/konakpastahanesi" target="_blank" rel="noopener" class="btn btn-outline-dark">Instagram'da Bizi Takip Edin</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal / Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Kapat">&times;</button>
+        <button class="lightbox-prev" onclick="changeImage(-1)" aria-label="Önceki">&#10094;</button>
+        <img src="" alt="Galeri Detay" class="lightbox-img" id="lightboxImg">
+        <button class="lightbox-next" onclick="changeImage(1)" aria-label="Sonraki">&#10095;</button>
+    </div>
+
+    <!-- Müşteri Deneyimi Bölümü -->
+    <section class="section" style="background-color: #F4EFEA;">
+        <div class="container" style="text-align: center;">
+            <span class="section-tag fade-up">PAYLAŞILAN ANLAR</span>
+            <h2 class="section-title fade-up">Özel Anlarınıza Eşlik Ediyoruz</h2>
+            <p class="section-desc fade-up">En değerli günlerinize lezzet katmanın mutluluğunu yaşıyoruz.</p>
+
+            <div class="experience-grid">
+                <div class="experience-card fade-up">
+                    <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=600&q=80" alt="Doğum Günü Kutlamaları" class="experience-img" loading="lazy">
+                    <div class="experience-body">
+                        <h3 class="experience-title">Doğum Günü Kutlamaları</h3>
+                        <p class="experience-desc">Yeni yaş heyecanına tatlı bir dokunuş katan özel konsept pastalar.</p>
+                    </div>
+                </div>
+                <div class="experience-card fade-up">
+                    <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Nişan ve Söz Merasimleri" class="experience-img" loading="lazy">
+                    <div class="experience-body">
+                        <h3 class="experience-title">Nişan ve Söz Merasimleri</h3>
+                        <p class="experience-desc">Birlikteliğe atılan ilk adımlarda zarif ve şık sunumlar.</p>
+                    </div>
+                </div>
+                <div class="experience-card fade-up">
+                    <!-- Görsel Değişimi: src attribute güncellenebilir -->
+                    <img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=600&q=80" alt="Aile Buluşmaları" class="experience-img" loading="lazy">
+                    <div class="experience-body">
+                        <h3 class="experience-title">Aile Buluşmaları</h3>
+                        <p class="experience-desc">Pazar tatlılarından özel buluşmalara samimi sofraların tamamlayıcısı.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section class="section" id="iletisim">
+        <div class="container">
+            <div class="contact-card fade-up">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-tag" style="color: var(--accent-gold);">İLETİŞİM</span>
+                        <h2 class="contact-info-title font-serif">Lezzetlerimizi Keşfetmek İçin Bekliyoruz</h2>
+                        <p class="contact-info-p">Sipariş detayları, özel tasarım talepleri ve adres bilgileri için bizimle doğrudan iletişime geçebilirsiniz.</p>
+
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <div>
+                                    <div class="contact-item-title">ADRES</div>
+                                    <div class="contact-item-value">İstanbul / Küçükçekmece</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div>
+                                    <div class="contact-item-title">TELEFON</div>
+                                    <div class="contact-item-value"><a href="tel:+905301547006" style="text-decoration: underline;">0530 154 70 06</a></div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div>
+                                    <div class="contact-item-title">INSTAGRAM</div>
+                                    <div class="contact-item-value"><a href="https://instagram.com/konakpastahanesi" target="_blank" rel="noopener" style="text-decoration: underline;">@konakpastahanesi</a></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-buttons">
+                            <a href="tel:+905301547006" class="btn btn-gold">Hemen Ara</a>
+                            <a href="https://maps.app.goo.gl/wizRKDFKHuhg3DgZ6" target="_blank" rel="noopener" class="btn btn-outline-light">Yol Tarifi Al</a>
+                            <a href="https://instagram.com/konakpastahanesi" target="_blank" rel="noopener" class="btn btn-outline-light">Instagram'dan İncele</a>
+                        </div>
+                    </div>
+
+                    <div class="map-placeholder">
+                        <div class="map-placeholder-title font-serif">Konak Pastahanesi</div>
+                        <p style="color: rgba(255,255,255,0.7); margin-bottom: 1.5rem; font-size: 0.95rem;">Küçükçekmece, İstanbul adresimizde hizmetinizdeyiz.</p>
+                        <a href="https://maps.app.goo.gl/wizRKDFKHuhg3DgZ6" target="_blank" rel="noopener" class="btn btn-gold">Haritada Görele</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo-text">KONAK PASTAHANESİ</div>
+                    <p class="footer-desc">Özel gün pastaları, taze ekler, baklava ve kurabiye çeşitlerimizle İstanbul Küçükçekmece'de hizmet vermekteyiz.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Hızlı Bağlantılar</h4>
+                    <ul class="footer-links">
+                        <li><a href="#anasyfa">Ana Sayfa</a></li>
+                        <li><a href="#hikayemiz">Hikâyemiz</a></li>
+                        <li><a href="#lezzetlerimiz">Lezzetlerimiz</a></li>
+                        <li><a href="#ozeltasarim">Özel Tasarımlar</a></li>
+                        <li><a href="#galeri">Galeri</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">İletişim Bilgileri</h4>
+                    <ul class="footer-links">
+                        <li>Konum: İstanbul / Küçükçekmece</li>
+                        <li>Telefon: <a href="tel:+905301547006">0530 154 70 06</a></li>
+                        <li>Instagram: <a href="https://instagram.com/konakpastahanesi" target="_blank" rel="noopener">@konakpastahanesi</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Konak Pastahanesi. Tüm hakları saklıdır.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sabit Mobil İletişim Çubuğu -->
+    <div class="mobile-nav-bar">
+        <a href="tel:+905301547006" class="mobile-nav-item">
+            <span>Ara</span>
+        </a>
+        <a href="https://maps.app.goo.gl/wizRKDFKHuhg3DgZ6" target="_blank" rel="noopener" class="mobile-nav-item">
+            <span>Yol Tarifi</span>
+        </a>
+        <a href="https://instagram.com/konakpastahanesi" target="_blank" rel="noopener" class="mobile-nav-item">
+            <span>Instagram</span>
+        </a>
+    </div>
+
+    <!-- JavaScript Kodları -->
+    <script>
+        // Header Kaydırma Efekti
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobil Hamburger Menü
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Menüye Tıklandığında Kapanma
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Galeri Lightbox Fonksiyonları
+        const galleryImages = [
+            "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=1200&q=80"
+        ];
+
+        let currentImgIdx = 0;
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+
+        function openLightbox(index) {
+            currentImgIdx = index;
+            lightboxImg.src = galleryImages[currentImgIdx];
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function changeImage(step) {
+            currentImgIdx = (currentImgIdx + step + galleryImages.length) % galleryImages.length;
+            lightboxImg.src = galleryImages[currentImgIdx];
+        }
+
+        // Klavye ile Lightbox Kontrolü
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') changeImage(-1);
+            if (e.key === 'ArrowRight') changeImage(1);
+        });
+
+        // Scroll Animasyonları (Intersection Observer)
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-up').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
